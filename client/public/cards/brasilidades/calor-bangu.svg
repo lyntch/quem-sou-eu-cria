@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="heatSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF4D2D"/>
+      <stop offset="55%" stop-color="#FB923C"/>
+      <stop offset="100%" stop-color="#FFE047"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#heatSky)"/>
+  <!-- Blazing angry sun -->
+  <g transform="translate(96, 86)">
+    <g stroke="#141413" stroke-width="3" fill="#FFE047">
+      <polygon points="0,-68 10,-46 -10,-46"/>
+      <polygon points="0,68 10,46 -10,46"/>
+      <polygon points="-68,0 -46,10 -46,-10"/>
+      <polygon points="68,0 46,10 46,-10"/>
+      <polygon points="-48,-48 -26,-38 -38,-26"/>
+      <polygon points="48,-48 38,-26 26,-38"/>
+      <polygon points="-48,48 -38,26 -26,38"/>
+      <polygon points="48,48 26,38 38,26"/>
+    </g>
+    <circle cx="0" cy="0" r="42" fill="#FFE047" stroke="#141413" stroke-width="3.5"/>
+    <!-- Sunglasses on scorching sun -->
+    <rect x="-26" y="-12" width="22" height="14" rx="4" fill="#141413"/>
+    <rect x="4" y="-12" width="22" height="14" rx="4" fill="#141413"/>
+    <line x1="-4" y1="-6" x2="4" y2="-6" stroke="#141413" stroke-width="3"/>
+    <path d="M-12 16 Q0 24 12 16" fill="none" stroke="#141413" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <!-- Melting asphalt road -->
+  <rect x="0" y="218" width="400" height="82" fill="#27272A" stroke="#141413" stroke-width="3"/>
+  <!-- Heat haze waves -->
+  <path d="M24 210 Q38 195 24 180 Q10 165 24 150" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.75"/>
+  <path d="M168 214 Q182 198 168 182 Q154 166 168 150" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.75"/>
+  <path d="M356 212 Q370 196 356 180 Q342 164 356 148" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.75"/>
+  <!-- Melting road dash -->
+  <path d="M35 256 Q70 248 110 260 Q145 270 175 254" fill="none" stroke="#FFE047" stroke-width="7" stroke-linecap="round"/>
+  <!-- Giant street digital thermometer pole -->
+  <rect x="274" y="156" width="16" height="90" fill="#52525B" stroke="#141413" stroke-width="3"/>
+  <rect x="206" y="42" width="152" height="122" rx="16" fill="#18181B" stroke="#141413" stroke-width="4"/>
+  <rect x="218" y="54" width="128" height="98" rx="10" fill="#09090B" stroke="#3F3F46" stroke-width="2"/>
+  <text x="282" y="114" text-anchor="middle" font-family="monospace" font-weight="900" font-size="44" fill="#FF4D2D">50°C</text>
+  <text x="282" y="140" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="13" fill="#FFE047">SENSAÇÃO TÉRMICA</text>
+  <!-- Sweat drops -->
+  <path d="M180 78 Q192 98 180 108 Q168 98 180 78 Z" fill="#38BDF8" stroke="#141413" stroke-width="2.5"/>
+  <path d="M196 116 Q204 128 196 136 Q188 128 196 116 Z" fill="#38BDF8" stroke="#141413" stroke-width="2"/>
+</svg>

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <!-- House interior background -->
+  <rect width="400" height="300" fill="#FEF3C7"/>
+  <!-- Open doorway on left showing sunny street -->
+  <rect x="18" y="34" width="136" height="200" rx="6" fill="#7DD3FC" stroke="#141413" stroke-width="3.5"/>
+  <!-- Sun outside -->
+  <circle cx="52" cy="68" r="18" fill="#FFE047" stroke="#141413" stroke-width="2.5"/>
+  <!-- Sidewalk & street outside -->
+  <rect x="20" y="176" width="132" height="56" fill="#D6D3D1" stroke="#141413" stroke-width="2"/>
+  <!-- Soccer ball waiting outside on street -->
+  <circle cx="72" cy="206" r="18" fill="#FFFFFF" stroke="#141413" stroke-width="2.8"/>
+  <polygon points="72,196 80,202 77,211 67,211 64,202" fill="#141413"/>
+  <line x1="72" y1="196" x2="72" y2="188" stroke="#141413" stroke-width="2"/>
+  <line x1="80" y1="202" x2="88" y2="199" stroke="#141413" stroke-width="2"/>
+  <line x1="64" y1="202" x2="56" y2="199" stroke="#141413" stroke-width="2"/>
+  <!-- Open wooden door panel swung inward -->
+  <polygon points="154,34 184,50 184,226 154,234" fill="#B45309" stroke="#141413" stroke-width="3"/>
+  <circle cx="174" cy="142" r="4" fill="#FFE047" stroke="#141413" stroke-width="2"/>
+
+  <!-- Interior floor -->
+  <rect x="0" y="232" width="400" height="68" fill="#E5E7EB" stroke="#141413" stroke-width="3"/>
+
+  <!-- Kid boneco holding glass of water (sad/shocked) -->
+  <g transform="translate(222, 168)">
+    <!-- Head -->
+    <circle cx="0" cy="0" r="22" fill="#F1C27D" stroke="#141413" stroke-width="3"/>
+    <path d="M-20 -8 Q0 -30 20 -8 Z" fill="#141413"/>
+    <circle cx="-7" cy="0" r="3" fill="#141413"/>
+    <circle cx="7" cy="0" r="3" fill="#141413"/>
+    <!-- Sad mouth -->
+    <path d="M-7 12 Q0 6 7 12" fill="none" stroke="#141413" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- Sweat drop -->
+    <path d="M16 -6 Q21 2 16 6 Q11 2 16 -6 Z" fill="#38BDF8" stroke="#141413" stroke-width="1.5"/>
+    <!-- Body -->
+    <rect x="-18" y="24" width="36" height="44" rx="10" fill="#FF4D2D" stroke="#141413" stroke-width="3"/>
+    <rect x="-16" y="54" width="32" height="16" rx="4" fill="#2541FF" stroke="#141413" stroke-width="2.5"/>
+    <!-- Arm holding glass of water -->
+    <path d="M-16 36 L-36 32" stroke="#F1C27D" stroke-width="10" stroke-linecap="round"/>
+    <path d="M-16 36 L-36 32" stroke="#141413" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- Glass of water -->
+    <polygon points="-48,14 -30,14 -33,38 -45,38" fill="#E0F2FE" stroke="#141413" stroke-width="2.5"/>
+    <polygon points="-46,22 -32,22 -34,36 -44,36" fill="#38BDF8"/>
+  </g>
+
+  <!-- Mom boneco pointing firmly inside -->
+  <g transform="translate(328, 130)">
+    <circle cx="0" cy="0" r="24" fill="#E0AC69" stroke="#141413" stroke-width="3"/>
+    <path d="M-24 -2 C-24 -32, 26 -32, 26 2 C26 16, 16 24, 16 24 L-16 24 Z" fill="#3B2314" stroke="#141413" stroke-width="2.5"/>
+    <!-- Stern eyes & eyebrows -->
+    <line x1="-15" y1="-7" x2="-5" y2="-3" stroke="#141413" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="-10" cy="1" r="2.8" fill="#141413"/>
+    <line x1="1" y1="-3" x2="10" y2="-7" stroke="#141413" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="5" cy="1" r="2.8" fill="#141413"/>
+    <path d="M-10 12 Q-2 8 6 12" fill="none" stroke="#141413" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- Dress -->
+    <path d="M-24 26 L24 26 L30 104 L-30 104 Z" fill="#7C3AED" stroke="#141413" stroke-width="3" stroke-linejoin="round"/>
+    <!-- Pointing arm inward (right/down) -->
+    <path d="M-22 42 L-54 36" stroke="#E0AC69" stroke-width="11" stroke-linecap="round"/>
+    <path d="M-22 42 L-54 36" stroke="#141413" stroke-width="2.8" stroke-linecap="round"/>
+  </g>
+
+  <!-- Speech bubble from Mom -->
+  <g transform="translate(194, 18)">
+    <rect x="0" y="0" width="188" height="62" rx="16" fill="#C6F135" stroke="#141413" stroke-width="3"/>
+    <polygon points="122,62 134,78 144,62" fill="#C6F135" stroke="#141413" stroke-width="3" stroke-linejoin="round"/>
+    <rect x="120" y="56" width="26" height="9" fill="#C6F135"/>
+    <text x="94" y="27" text-anchor="middle" font-family="sans-serif" font-weight="900" font-size="14" fill="#141413">AGORA NÃO SAI</text>
+    <text x="94" y="48" text-anchor="middle" font-family="sans-serif" font-weight="900" font-size="15" fill="#141413">MAIS NÃO! 🏠</text>
+  </g>
+</svg>

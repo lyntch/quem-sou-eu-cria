@@ -1,0 +1,256 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #f6f2e9;
+  --bg-subtle: #ece5d5;
+  --surface: #ffffff;
+  --surface-alt: #faf7f0;
+  --ink: #141413;
+  --ink-muted: #57534e;
+  --border: #141413;
+  --border-soft: #d5cdbc;
+  --shadow: #141413;
+  --dot: rgba(20, 20, 19, 0.08);
+  --lime: #c6f135;
+  --lime-soft: rgba(198, 241, 53, 0.25);
+  --coral: #ff4d2d;
+  --coral-soft: rgba(255, 77, 45, 0.16);
+  --cobalt: #2541ff;
+  --cobalt-soft: rgba(37, 65, 255, 0.1);
+  --cobalt-text: #2541ff;
+  --surface-glass: rgba(255, 255, 255, 0.94);
+  --sticker: #ffe047;
+  --sticker-tape: rgba(255, 255, 255, 0.65);
+  --secret-bg: #141413;
+  --secret-stripe: rgba(198, 241, 53, 0.14);
+  --secret-ink: #c6f135;
+}
+
+:root.dark {
+  --bg: #0e1014;
+  --bg-subtle: #151821;
+  --surface: #171a21;
+  --surface-alt: #1f242f;
+  --ink: #f4f1ea;
+  --ink-muted: #a8a59e;
+  --border: #3a4154;
+  --border-soft: #262b38;
+  --shadow: #000000;
+  --dot: rgba(244, 241, 234, 0.06);
+  --lime: #c6f135;
+  --lime-soft: rgba(198, 241, 53, 0.18);
+  --coral: #ff5c3e;
+  --coral-soft: rgba(255, 92, 62, 0.2);
+  --cobalt: #2541ff;
+  --cobalt-soft: rgba(124, 146, 255, 0.15);
+  --cobalt-text: #7c92ff;
+  --surface-glass: rgba(23, 26, 33, 0.94);
+  --sticker: #ffe047;
+  --sticker-tape: rgba(244, 241, 234, 0.35);
+  --secret-bg: #202533;
+  --secret-stripe: rgba(198, 241, 53, 0.12);
+  --secret-ink: #c6f135;
+}
+
+@layer base {
+  html,
+  body {
+    overflow-x: clip;
+    background-color: var(--bg);
+    color: var(--ink);
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -webkit-tap-highlight-color: transparent;
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  body {
+    min-height: 100dvh;
+    background-image: radial-gradient(var(--dot) 1.25px, transparent 1.25px);
+    background-size: 20px 20px;
+  }
+
+  button,
+  a,
+  input,
+  textarea,
+  select {
+    touch-action: manipulation;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: 'Bricolage Grotesque', system-ui, sans-serif;
+    letter-spacing: -0.02em;
+  }
+}
+
+.pb-safe {
+  padding-bottom: max(0.65rem, env(safe-area-inset-bottom));
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Tabuleiro interativo estilo "Quem Sou Eu / Cara a Cara" (efeito abaixar/levantar cabeça) */
+.board-tile-stage {
+  perspective: 680px;
+}
+
+.board-tile-head {
+  transform-origin: bottom center;
+  transition: transform 0.3s cubic-bezier(0.34, 1.45, 0.64, 1), filter 0.22s ease, opacity 0.22s ease;
+  will-change: transform;
+}
+
+.board-tile-down .board-tile-head {
+  transform: rotateX(52deg) scale(0.9);
+  filter: grayscale(0.9) brightness(0.65);
+  opacity: 0.55;
+}
+
+.zine-card {
+  background-color: var(--surface);
+  border: 2px solid var(--border);
+  box-shadow: 4px 4px 0 var(--shadow);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.2s ease;
+}
+
+.zine-card-sm {
+  background-color: var(--surface);
+  border: 2px solid var(--border);
+  box-shadow: 3px 3px 0 var(--shadow);
+}
+
+.zine-btn {
+  border: 2px solid var(--border);
+  box-shadow: 3px 3px 0 var(--shadow);
+  transition: transform 0.12s ease, box-shadow 0.12s ease, filter 0.12s ease;
+}
+
+.zine-btn:hover:not(:disabled) {
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0 var(--shadow);
+}
+
+.zine-btn:active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: 0 0 0 var(--shadow);
+}
+
+.zine-btn:disabled {
+  opacity: 0.52;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.zine-input {
+  background-color: var(--surface-alt);
+  color: var(--ink);
+  border: 2px solid var(--border);
+  transition: box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.zine-input:focus {
+  outline: none;
+  box-shadow: 3px 3px 0 var(--cobalt);
+  border-color: var(--cobalt);
+}
+
+.forehead-sticker {
+  position: relative;
+  background-color: var(--sticker);
+  color: #141413;
+  border: 2px solid #141413;
+  box-shadow: 3px 3px 0 var(--shadow);
+}
+
+.forehead-sticker::before {
+  content: '';
+  position: absolute;
+  top: -8px;
+  left: 50%;
+  transform: translateX(-50%) rotate(-1.5deg);
+  width: 54px;
+  height: 14px;
+  background: var(--sticker-tape);
+  border: 1px solid rgba(20, 20, 19, 0.25);
+  border-radius: 2px;
+  pointer-events: none;
+}
+
+.secret-sticker {
+  position: relative;
+  background-color: var(--secret-bg);
+  background-image: repeating-linear-gradient(
+    -45deg,
+    transparent,
+    transparent 8px,
+    var(--secret-stripe) 8px,
+    var(--secret-stripe) 16px
+  );
+  color: var(--secret-ink);
+  border: 2px dashed var(--lime);
+  box-shadow: 3px 3px 0 var(--shadow);
+}
+
+@keyframes reactionFloat {
+  0% {
+    opacity: 0;
+    transform: translateY(16px) scale(0.85) rotate(-2deg);
+  }
+  15% {
+    opacity: 1;
+    transform: translateY(0px) scale(1.03) rotate(1deg);
+  }
+  80% {
+    opacity: 1;
+    transform: translateY(-24px) scale(1) rotate(-1deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-48px) scale(0.95);
+  }
+}
+
+.animate-reaction-float {
+  animation: reactionFloat 3s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes popIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.94) translateY(6px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.animate-pop-in {
+  animation: popIn 0.22s ease-out forwards;
+}
+
+/* Custom thin scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-soft);
+  border-radius: 999px;
+}
